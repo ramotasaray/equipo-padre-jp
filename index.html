@@ -129,7 +129,7 @@ blockquote cite{display:block;font-size:14px;color:var(--mute);font-style:normal
 <div><b>Todo por el grupo</b>Seguimos con el WhatsApp del equipo. Los recordatorios de tareas llegan solos por correo.</div>
 <div><b>Nos vemos una vez al mes</b>Un mes integración, el otro resultados. Convoca Giselle.</div>
 </div>
-<p class="note" style="margin-top:18px">Actualizado el 30 nov 2026.</p>
+<p class="note" style="margin-top:18px">Actualizado el 8 dic 2026.</p>
 </div></section>
 
 <script>
@@ -137,10 +137,10 @@ blockquote cite{display:block;font-size:14px;color:var(--mute);font-style:normal
 // h: [fase 1, fase 2]; null = no está en ese rol en esa fase
 const roles=[
 {n:"Revisión",d:"El ojo humano sobre lo que edita la IA.",p:[
- {w:"Irais",h:["1–1,5 h","1 h"],lead:1,t:["Episodio: el hook, el final y lo que marque la IA","Agenda el episodio en Spotify"]},
+ {w:"Irais",h:["1–1,5 h","1 h"],lead:1,t:["Episodio: el hook, el final y lo que marque la IA"]},
  {w:"Cristina",h:["1–1,5 h","1 h"],t:["Los 2 segmentos","Sube fotos y cápsula a la carpeta apenas las tenga. Límite: lunes (fotos) y viernes (cápsula) de la semana anterior al episodio"]},
- {w:"Penélope y Rob",h:["45 min","30 min"],t:["Los 4 clips, los dos, cada semana: así hay doble opinión","En YouTube: pantallas finales del episodio y video relacionado de los 4 Shorts. Se turnan: Rob los episodios impares, Penélope los pares"]}],
- c:"Revisión el jueves a las 8 p.m.; Spotify el sábado; YouTube el lunes"},
+ {w:"Penélope y Rob",h:["45 min","30 min"],t:["Los 4 clips, los dos, cada semana: así hay doble opinión","Ajustes YT, el lunes en que sale el episodio, de una sola vez: pantallas finales del episodio y los segmentos, y video relacionado de los 4 Shorts, todo apuntando al episodio. Se turnan: Rob los episodios impares, Penélope los pares"]}],
+ c:"Revisión el jueves a las 8 p.m.; YouTube el lunes"},
 {n:"Carruseles",d:"El formato que mejor nos funciona.",p:[
  {w:"Celeste",h:["1,5 h","1,5 h"],lead:1,t:["Diseña y agenda los 2 carruseles de la semana","Apoya con artes el canal de difusión"]},
  {w:"Ana Karla",h:["respaldo","respaldo"],t:["Pone la música al agendar","Cubre cuando Celeste no puede"]}],
@@ -168,14 +168,14 @@ const roles=[
 {n:"Laboratorio",d:"Probar cosas nuevas. Con la IA, probar cuesta poco.",p:[
  {w:"Por definir",h:[null,"1–2 h"],lead:1,t:["TikTok con preguntas generales","Último slide del carrusel que pide comentar una palabra (por ejemplo, \"reflexión\") y manda por DM preguntas para reflexionar","Aliados, contenido de seguidores y campaña \"este podcast es para ti\""]}],
  c:"1 experimento al mes"},
-{n:"Dirección",d:"Rumbo, sistema de IA y decisiones.",p:[{w:"Ramo",h:["3–5 h","2–4 h"],lead:1,t:["Deja editado con IA el material de la semana siguiente","Aplica los cambios de Revisión y mejora la IA","Coordina al equipo"]}],c:"Material listo el martes; todo agendado el viernes"}
+{n:"Dirección",d:"Rumbo, sistema de IA y decisiones.",p:[{w:"Ramo",h:["3–5 h","2–4 h"],lead:1,t:["Deja editado con IA el material de la semana siguiente","Aplica los cambios de Revisión y mejora la IA","Sube el episodio a Spotify","Coordina al equipo"]}],c:"Material listo el martes; todo agendado el viernes"}
 ];
 const week=[
 {d:"Martes",s:"Ramo",t:["Deja editado con IA el material del episodio que sale el lunes siguiente: episodio, 2 segmentos y 4 clips"]},
 {d:"Jueves",s:"8 p.m.",t:["Cierra la revisión: Irais (episodio), Cristina (segmentos), Penélope y Rob (clips)"]},
-{d:"Viernes",s:"Ramo",t:["Aplica los cambios y deja todo agendado","Último día para la cápsula del episodio del lunes siguiente"]},
-{d:"Sábado",s:"Irais y Celeste",t:["Irais agenda el episodio en Spotify","Celeste deja agendados los carruseles de la semana siguiente"]},
-{d:"Lunes",s:"sale el episodio",t:["Rob o Penélope ponen las pantallas finales y el video relacionado de los 4 Shorts","Elihud revisa los números de la semana","Último día para las fotos del episodio del lunes siguiente"]},
+{d:"Viernes",s:"Ramo",t:["Aplica los cambios y deja todo agendado, Spotify incluido","Último día para la cápsula del episodio del lunes siguiente"]},
+{d:"Sábado",s:"Celeste",t:["Deja agendados los carruseles de la semana siguiente"]},
+{d:"Lunes",s:"sale el episodio",t:["Rob o Penélope hacen los Ajustes YT: pantallas finales y video relacionado, todo apuntando al episodio","Elihud revisa los números de la semana","Último día para las fotos del episodio del lunes siguiente"]},
 {d:"Toda la semana",s:"",t:["Cristina sube fotos y cápsula apenas las tiene","Melissa responde comentarios en 48 h","Ana Karla publica en el canal de difusión los miércoles"]}
 ];
 const dates=[
